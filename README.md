@@ -1,5 +1,7 @@
 # Rishi Mathur · Portfolio
 
+**Live portfolio** · [rishi-portfolio-xrbi.vercel.app](https://rishi-portfolio-xrbi.vercel.app/)
+
 Next.js App Router, React, TypeScript, Tailwind, GSAP ScrollTrigger, Lenis and Resend. The reel guided the centered navigation, red backdrop lettering, grayscale portrait, colored pointers, editorial columns and reveal timing. Pointers represent skills. They do not track other visitors.
 
 ## Run locally
