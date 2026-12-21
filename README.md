@@ -2,7 +2,28 @@
 
 **Live portfolio** · [rishi-portfolio-xrbi.vercel.app](https://rishi-portfolio-xrbi.vercel.app/)
 
-Next.js App Router, React, TypeScript, Tailwind, GSAP ScrollTrigger, Lenis and Resend. The reel guided the centered navigation, red backdrop lettering, grayscale portrait, colored pointers, editorial columns and reveal timing. Pointers represent skills. They do not track other visitors.
+I’m Rishi Mathur, a full stack developer and automation engineer based in Kanpur, India. I build web applications and Discord bots, and I’m studying Computer Science and Engineering with a specialization in the Internet of Things at PSIT.
+
+## Explore the portfolio
+
+- [Selected work](https://rishi-portfolio-xrbi.vercel.app/#work) walks through four projects. Each entry includes a workflow, a technology stack and an expandable engineering question.
+- [Freelance experience](https://rishi-portfolio-xrbi.vercel.app/#experience) covers my Discord development and community management work since 2022.
+- [Background](https://rishi-portfolio-xrbi.vercel.app/#about) includes my education, technical skills and five linked certificates.
+- [Developer terminal](https://rishi-portfolio-xrbi.vercel.app/#terminal) lets you explore from the keyboard. Try `help`, `projects` or `skills`. Use Tab to complete commands and the arrow keys to revisit them.
+- [Contact](https://rishi-portfolio-xrbi.vercel.app/#contact) includes email, social links and a downloadable résumé.
+
+## Project guide
+
+| Project | Engineering focus | Main tools |
+| --- | --- | --- |
+| Employee Management System | Role-based access, attendance, leave and payslips | Node.js, Express, MongoDB |
+| JARVIS AI Voice Assistant | Voice commands and spoken conversational responses | Python, SpeechRecognition, pyttsx3, OpenAI API |
+| Weather Application | Live conditions, responsive themes and network errors | JavaScript, HTML, CSS, REST API |
+| Student Management System | Roll-number lookups and persistent records | C, structs, binary file I/O |
+
+## How the site works
+
+Next.js App Router and TypeScript handle pages and server routes. Tailwind and custom CSS define the responsive layouts. GSAP animates the opening blueprint and scroll reveals, while Lenis handles smooth navigation. The colored pointers represent skills and do not track visitors.
 
 ## Run locally
 

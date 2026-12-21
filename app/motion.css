@@ -1,4 +1,4 @@
-:root {
+﻿:root {
 	--hot: #ff4928;
 }
 .portrait img {
@@ -329,4 +329,59 @@ blockquote {
 	.stats {
 		right: 3vw;
 	}
+}
+.flow {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+	padding: 14px 0;
+	border-block: 1px solid var(--line);
+	font: 600 12px / 1.6 var(--mono);
+	color: var(--paper);
+}
+.flow li + li:before {
+	content: "→";
+	color: var(--hot);
+	margin-right: 8px;
+}
+#work article summary {
+	line-height: 1.45;
+	justify-content: space-between;
+}
+.practice {
+	display: grid;
+	grid-template-columns: 1fr 1fr;
+	gap: 6vw;
+	margin: 4vw 0 8vw;
+}
+.practice h2 {
+	font-size: 6.6vw;
+	margin-top: 0;
+}
+.practice strong {
+	font-size: clamp(21px, 1.8vw, 32px);
+	display: block;
+}
+.practice .entry {
+	padding-block: 22px;
+}
+.practice p {
+	margin-bottom: 0;
+}
+@media (max-width: 760px) {
+	.practice {
+		grid-template-columns: 1fr;
+		margin: 32px 0 60px;
+	}
+	.practice h2 {
+		font-size: 13vw;
+	}
+	.flow {
+		font-size: 11px;
+	}
+}
+
+article h3 {
+	margin-right: 8px;
 }

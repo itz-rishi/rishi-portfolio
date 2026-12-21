@@ -48,6 +48,20 @@ export const experience = [
 	"Independent Contractor · Remote",
 	"I develop and deploy custom Discord bots for moderation, role assignments and community engagement. I connect REST APIs and webhooks to deliver notifications, retrieve media and track server activity.",
 ];
+export const freelanceWork = [
+	[
+		"Community management",
+		"I work with Discord communities directly. I also build and deploy the bots that handle recurring moderation tasks and assign member roles.",
+	],
+	[
+		"Notifications and media",
+		"I connect external services to Discord through REST APIs and webhooks. The bots can post automated notifications and fetch media inside a server.",
+	],
+	[
+		"Engagement and analytics",
+		"I build features that help members participate and give community managers a way to track server activity.",
+	],
+];
 export const education = [
 	[
 		"2023 — 2027",
@@ -74,6 +88,9 @@ export type Project = {
 	category: string;
 	summary: string;
 	detail: string;
+	flow: string[];
+	question: string;
+	answer: string;
 	stack: string;
 	repo?: string;
 	demo?: string;
@@ -83,6 +100,10 @@ export const projects: Project[] = [
 	{
 		title: "Employee Management System",
 		category: "Full stack",
+		flow: ["Sign in", "Check role", "Open controls"],
+		question: "Who can change employee records?",
+		answer:
+			"A session identifies the signed-in user. The server checks their role before allowing access to administrative routes, keeping those controls separate from everyday attendance and leave tasks.",
 		summary:
 			"One workspace for employee records, attendance and leave requests.",
 		detail:
@@ -92,6 +113,10 @@ export const projects: Project[] = [
 	{
 		title: "JARVIS AI Voice Assistant",
 		category: "Voice automation",
+		flow: ["Speech", "Recognize intent", "Act or reply"],
+		question: "What happens when a request isn’t a command?",
+		answer:
+			"A search or playback request triggers a task. When the request calls for conversation instead, JARVIS uses the OpenAI API as a fallback and speaks the response aloud.",
 		summary:
 			"A hands-free assistant for web searches, media playback and voice-controlled tasks.",
 		detail:
@@ -101,6 +126,10 @@ export const projects: Project[] = [
 	{
 		title: "Weather Application",
 		category: "Frontend",
+		flow: ["Validate input", "Fetch weather", "Adapt theme"],
+		question: "What if the weather service is unreachable?",
+		answer:
+			"Input validation catches invalid requests before they leave the browser. Network error handling covers a different case, when a valid request fails to return live weather data.",
 		summary:
 			"A responsive live weather interface that changes its theme with the weather.",
 		detail:
@@ -110,6 +139,10 @@ export const projects: Project[] = [
 	{
 		title: "Student Management System",
 		category: "Command line",
+		flow: ["Roll number", "Find record", "Save changes"],
+		question: "How do edits survive a restart?",
+		answer:
+			"The program uses a roll number to find the matching student record. It writes the updated struct to a binary file so the next session can read the saved changes.",
 		summary:
 			"A command-line tool for creating, finding, updating and deleting student records.",
 		detail:

@@ -120,14 +120,20 @@ export default function Page() {
 							</div>
 							<h3>{x.title}</h3>
 							<p>{x.summary}</p>
+							<ol className="flow" aria-label="Example workflow">
+								{x.flow.map((step) => (
+									<li key={step}>{step}</li>
+								))}
+							</ol>
+							<p>{x.detail}</p>
 							<div className="tags">
 								{x.stack.split(" · ").map((t) => (
 									<span key={t}>{t}</span>
 								))}
 							</div>
 							<details>
-								<summary>Project details</summary>
-								<p>{x.detail}</p>
+								<summary>{x.question}</summary>
+								<p>{x.answer}</p>
 								{x.image && (
 									<Image src={x.image} width={600} height={360} alt={x.title} />
 								)}
@@ -139,7 +145,29 @@ export default function Page() {
 					<Repos />
 				</section>
 				<section id="experience">
-					<small>02 / Milestones</small>
+					<small>02 / Freelance experience</small>
+					<div className="practice">
+						<div>
+							<h2>
+								Discord
+								<br />
+								<b>automation.</b>
+							</h2>
+							<strong>{p.experience[1]}</strong>
+							<p>
+								{p.experience[2]} · {p.experience[0]}
+							</p>
+						</div>
+						<div>
+							{p.freelanceWork.map(([title, body]) => (
+								<div className="entry" key={title}>
+									<strong>{title}</strong>
+									<p>{body}</p>
+								</div>
+							))}
+						</div>
+					</div>
+					<small>Milestones</small>
 					<div className="spread">
 						<h2>
 							Built fast.
@@ -160,7 +188,7 @@ export default function Page() {
 					</div>
 				</section>
 				<section id="about">
-					<small>03 / About &amp; experience</small>
+					<small>03 / About &amp; education</small>
 					<h2>
 						Not just code.
 						<br />
@@ -180,11 +208,21 @@ export default function Page() {
 							))}
 						</div>
 						<div className="entry">
-							<small>{p.experience[0]}</small>
-							<strong>{p.experience[1]}</strong>
-							<p>{p.experience[2]}</p>
-							<p>{p.experience[3]}</p>
-							<p>I also contribute to open source on GitHub.</p>
+							<small>Outside the classroom</small>
+							<strong>From algorithms to applications</strong>
+							<p>
+								I practice data structures and algorithms on LeetCode and
+								HackerRank. In my student management project, that meant
+								thinking about how to find a record by roll number and keep it
+								available after the program closes.
+							</p>
+							<p>
+								I also contribute to open source on{" "}
+								<a className="underline" href={p.github}>
+									GitHub ↗
+								</a>
+								.
+							</p>
 						</div>
 						<blockquote>
 							I don’t just write code. I build systems that solve real problems.
@@ -203,7 +241,7 @@ export default function Page() {
 									FaCode,
 								][i];
 								return (
-									<details key={key} open={i === 0}>
+									<details key={key} open={i < 3}>
 										<summary>
 											<Icon />
 											{key}
