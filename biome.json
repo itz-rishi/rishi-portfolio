@@ -1,0 +1,1 @@
+{"css":{"parser":{"tailwindDirectives":true}},"linter":{"rules":{"suspicious":{"noArrayIndexKey":"off"},"complexity":{"noImportantStyles":"off"},"style":{"noDescendingSpecificity":"off","noNonNullAssertion":"off","useTemplate":"off"}}}}

@@ -1,0 +1,15 @@
+node_modules/
+.next/
+.env*
+!.env.example
+.tools/
+.pdf/
+node.zip
+node-v*/
+*.tsbuildinfo
+next-env.d.ts
+
+# Private project drafts, source portrait and legacy duplicate PDF
+data/drafts.json
+public/portraits/
+public/resume/
