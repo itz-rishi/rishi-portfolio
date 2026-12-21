@@ -2,6 +2,8 @@ import "@fontsource/anton/latin-400.css";
 import "@fontsource-variable/inter/index.css";
 import "lenis/dist/lenis.css";
 import "./style.css";
+import "./reel.css";
+import "./motion.css";
 import { Analytics } from "@vercel/analytics/next";
 import { name, role, intro, github, linkedin } from "../data/profile";
 import { url } from "../lib/site";
@@ -40,6 +42,3 @@ export default function Layout({ children }: { children: React.ReactNode }) {
 		</html>
 	);
 }
-import "./reel.css";
-
-import "./motion.css";

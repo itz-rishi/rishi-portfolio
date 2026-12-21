@@ -43,7 +43,7 @@ export default function Page() {
 							alt="Rishi Mathur"
 							fill
 							priority
-							sizes="(max-width:760px) 100vw, 62vw"
+							unoptimized
 						/>
 					</div>
 					<div className="code" aria-hidden="true">

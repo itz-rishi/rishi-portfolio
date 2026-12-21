@@ -1,16 +1,20 @@
-﻿:root {
+:root {
 	--hot: #ff4928;
 }
-.portrait img {
-	clip-path: none;
-	filter: none;
-	object-fit: contain;
-}
+/* The WebP already contains the complete transparent silhouette. */
 .portrait {
+	position: absolute;
+	z-index: -2;
+	left: 55%;
 	top: 17%;
-	width: min(45vw, 69vh);
-	filter: none;
-	mask-image: linear-gradient(black 74%, transparent 97%);
+	translate: -50% 0;
+	width: min(45vw, 69svh);
+	aspect-ratio: 1085 / 1450;
+	mask-image: linear-gradient(black 78%, transparent 99%);
+}
+.portrait img {
+	object-fit: contain;
+	object-position: top center;
 }
 .blueprint,
 .fleet {
@@ -247,7 +251,7 @@ blockquote {
 @media (max-width: 760px) {
 	.portrait {
 		top: 14%;
-		width: min(78vw, 46vh);
+		width: min(78vw, 46svh);
 		left: 55%;
 	}
 	.fleet span:nth-child(n + 5),

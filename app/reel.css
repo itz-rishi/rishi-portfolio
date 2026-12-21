@@ -51,46 +51,6 @@ header > div {
 #home:after {
 	background: linear-gradient(transparent 75%, #050505 99%);
 }
-.portrait {
-	inset: 10% auto auto 55%;
-	translate: -50%;
-	height: auto;
-	width: min(54vw, 80vh);
-	aspect-ratio: 1085 / 1450;
-	mask-image: linear-gradient(#000 64%, transparent 90%);
-	filter: drop-shadow(-5px 0 9px #ff450099);
-}
-.portrait img {
-	filter: grayscale(1) contrast(1.08);
-	clip-path: polygon(
-		28% 22%,
-		30% 18%,
-		34% 14%,
-		43% 10%,
-		51% 8%,
-		61% 10%,
-		68% 14%,
-		72% 21%,
-		68% 29%,
-		66% 32%,
-		64% 37%,
-		61% 40%,
-		61% 43%,
-		67% 46%,
-		85% 49%,
-		90% 52%,
-		100% 74%,
-		100% 100%,
-		0 100%,
-		0 71%,
-		9% 53%,
-		14% 49%,
-		33% 44%,
-		38% 41%,
-		36% 35%,
-		34% 30%
-	);
-}
 .title {
 	width: 32vw;
 }
@@ -203,11 +163,6 @@ h1 span + span:after {
 	}
 	.backtype {
 		top: 82px;
-	}
-	.portrait {
-		width: min(94vw, 59vh);
-		top: 11%;
-		left: 57%;
 	}
 	#home {
 		padding-bottom: 85px;
