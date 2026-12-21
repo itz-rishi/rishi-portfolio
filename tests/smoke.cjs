@@ -1,3 +1,7 @@
+const assert = require("node:assert/strict");
+const port = Number(process.argv[2] || 3202);
+assert(Number.isInteger(port) && port > 0 && port <= 65535);
+const base = "http://127.0.0.1:" + port;
 require("node:fs").mkdirSync(".pdf", { recursive: true });
 const { chromium } = require("playwright-core");
 (async () => {
@@ -9,7 +13,7 @@ const { chromium } = require("playwright-core");
 				reducedMotion: width === 320 ? "reduce" : "no-preference",
 			});
 			p.on("pageerror", console.error);
-			await p.goto("http://127.0.0.1:3202");
+			await p.goto(base);
 			await p.waitForTimeout(3450);
 			console.log(
 				width,
@@ -32,24 +36,18 @@ const { chromium } = require("playwright-core");
 			const input = p.locator(".shell input");
 			await input.fill("pro");
 			await input.press("Tab");
-			console.log(await input.inputValue());
+			assert.equal(await input.inputValue(), "projects");
 			await input.press("Enter");
 			await input.press("ArrowUp");
-			console.log(await input.inputValue());
-			for (const data of [
-				{},
-				{
-					name: "Test",
-					subject: "Test",
-					message: "Hello",
-					email: "test@example.org",
-				},
-			])
-				console.log(
-					(
-						await p.request.post("http://127.0.0.1:3202/api/contact", { data })
-					).status(),
-				);
+			assert.equal(await input.inputValue(), "projects");
+			// Never submit a deliverable message during smoke tests.
+			const invalid = await p.request.post(base + "/api/contact", { data: {} });
+			assert.equal(invalid.status(), 400);
+			assert.equal(await p.evaluate(() => document.body.scrollWidth), width);
+			for (const anchor of await p.locator(".project-source").all()) {
+				const href = await anchor.getAttribute("href");
+				assert.match(href, /^https:\/\/github\.com\/itz-rishi\//);
+			}
 			for (const cmd of "help whoami about skills projects experience education certifications github linkedin contact resume clear unknown".split(
 				" ",
 			)) {
@@ -65,13 +63,7 @@ const { chromium } = require("playwright-core");
 					}),
 				),
 			);
-			if (
-				!(
-					await p.request.get(
-						"http://127.0.0.1:3202/documents/Rishi-Mathur.pdf",
-					)
-				).ok()
-			)
+			if (!(await p.request.get(base + "/documents/Rishi-Mathur.pdf")).ok())
 				throw Error("pdf");
 			await p.close();
 		}

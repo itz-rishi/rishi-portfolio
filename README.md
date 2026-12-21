@@ -60,7 +60,7 @@ For Vercel, import the source repository as a Next.js project, choose the root d
 
 ## Checks
 
-Run the production server on port 3202 and run `node tests/smoke.cjs` with Chrome installed and Resend unset. The script writes screenshots to the ignored .pdf directory. Inspect widths 320, 390, 768 and 1440. It exercises Work navigation, project expansion, terminal commands, the résumé route and contact validation. Live mail, third-party sharing permissions and physical device testing require separate verification.
+Run the production server on port 3202 and run `node tests/smoke.cjs` with Chrome installed. The script writes screenshots to the ignored .pdf directory. Inspect widths 320, 390, 768 and 1440. Pass a different local port as an argument if needed. The test sends only invalid form data to prevent accidental emails. It exercises Work navigation, project expansion, terminal commands, the résumé route and contact validation. Live mail, third-party sharing permissions and physical device testing require separate verification.
 
 ## Reel checkpoints
 
