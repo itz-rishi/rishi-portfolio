@@ -113,12 +113,32 @@ export default function Page() {
 						</p>
 					</div>
 					{p.projects.map((x, i) => (
-						<article key={x.title}>
+						<article
+							key={x.title}
+							className={x.repo ? "linked-project" : undefined}
+						>
 							<div className="index">
 								0{i + 1}
 								<small>{x.category}</small>
 							</div>
 							<h3>{x.title}</h3>
+							{x.repo && (
+								<a
+									className="project-source"
+									href={x.repo}
+									target="_blank"
+									rel="noopener noreferrer"
+									aria-label={
+										x.title +
+										" — " +
+										(x.repoLabel ?? "GitHub repository") +
+										" (opens in new tab)"
+									}
+								>
+									<FaGithub />
+									{x.repoLabel ?? "View on GitHub"} ↗
+								</a>
+							)}
 							<p>{x.summary}</p>
 							<ol className="flow" aria-label="Example workflow">
 								{x.flow.map((step) => (
@@ -137,7 +157,7 @@ export default function Page() {
 								{x.image && (
 									<Image src={x.image} width={600} height={360} alt={x.title} />
 								)}
-								{x.repo && <a href={x.repo}>Source ↗</a>}
+
 								{x.demo && <a href={x.demo}>Demo ↗</a>}
 							</details>
 						</article>

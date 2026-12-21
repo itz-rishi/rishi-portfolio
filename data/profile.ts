@@ -93,12 +93,14 @@ export type Project = {
 	answer: string;
 	stack: string;
 	repo?: string;
+	repoLabel?: string;
 	demo?: string;
 	image?: string;
 };
 export const projects: Project[] = [
 	{
 		title: "Employee Management System",
+		repo: github + "/FullStack-EMS",
 		category: "Full stack",
 		flow: ["Sign in", "Check role", "Open controls"],
 		question: "Who can change employee records?",
@@ -125,6 +127,7 @@ export const projects: Project[] = [
 	},
 	{
 		title: "Weather Application",
+		repo: github + "/Weatherline",
 		category: "Frontend",
 		flow: ["Validate input", "Fetch weather", "Adapt theme"],
 		question: "What if the weather service is unreachable?",
@@ -138,6 +141,8 @@ export const projects: Project[] = [
 	},
 	{
 		title: "Student Management System",
+		repo: github + "/StudentManagementSystem-2.0",
+		repoLabel: "Java v2.0 on GitHub",
 		category: "Command line",
 		flow: ["Roll number", "Find record", "Save changes"],
 		question: "How do edits survive a restart?",

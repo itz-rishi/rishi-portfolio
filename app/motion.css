@@ -385,3 +385,31 @@ blockquote {
 article h3 {
 	margin-right: 8px;
 }
+.linked-project {
+	position: relative;
+	isolation: isolate;
+}
+.project-source {
+	display: inline-flex;
+	align-items: center;
+	gap: 8px;
+	color: var(--hot);
+	font: 600 13px var(--mono);
+}
+.project-source::after {
+	content: "";
+	position: absolute;
+	inset: 0;
+	z-index: 1;
+}
+.project-source:focus-visible::after {
+	outline: 2px solid var(--hot);
+	outline-offset: 4px;
+}
+.linked-project details {
+	position: relative;
+	z-index: 2;
+}
+.project-source:hover {
+	color: var(--paper);
+}
