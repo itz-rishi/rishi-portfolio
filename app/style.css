@@ -402,6 +402,30 @@ aside .row > * {
 .shell a {
 	text-decoration: underline;
 }
+.location-wrap {
+	position: relative;
+	width: fit-content;
+}
+.location-link {
+	text-decoration: underline dotted;
+	text-underline-offset: 4px;
+}
+.location-preview {
+	display: none;
+	position: absolute;
+	z-index: 5;
+	bottom: 100%;
+	left: 0;
+	width: min(360px, 80vw);
+	aspect-ratio: 4 / 3;
+	border: 0;
+	border-radius: 12px;
+	box-shadow: 0 8px 32px #0008;
+}
+.location-wrap:hover .location-preview,
+.location-wrap:focus-within .location-preview {
+	display: block;
+}
 #contact form {
 	margin-top: 32px;
 }

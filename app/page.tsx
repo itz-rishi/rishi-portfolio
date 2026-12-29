@@ -318,7 +318,24 @@ export default function Page() {
 							<a download href={p.resume}>
 								Download resume ↓
 							</a>
-							<p>{p.location}</p>
+							<p className="location-wrap">
+								<a
+									className="location-link"
+									href="https://maps.app.goo.gl/9uB1CQu8Dg77nW4W8"
+									target="_blank"
+									rel="noopener noreferrer"
+								>
+									{p.location}
+								</a>
+								<iframe
+									className="location-preview"
+									title="Kanpur, Uttar Pradesh on Google Maps"
+									src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d114312.36273914746!2d80.25598193679815!3d26.4473037744183!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x399c4770b127c46f%3A0x1778302a9fbe7b41!2sKanpur%2C%20Uttar%20Pradesh!5e0!3m2!1sen!2sin!4v1798567463099!5m2!1sen!2sin"
+									loading="lazy"
+									referrerPolicy="strict-origin-when-cross-origin"
+									allowFullScreen
+								/>
+							</p>
 						</div>
 					</div>
 					<a className="top" href="#home">
