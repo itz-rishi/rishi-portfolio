@@ -95,7 +95,9 @@ export default function Page() {
 						</a>
 						<small>
 							<MapPin />
-							Kanpur, India
+							<a href={p.kanpurMap} target="_blank" rel="noopener noreferrer">
+								Kanpur, India
+							</a>
 						</small>
 					</div>
 				</section>
@@ -226,7 +228,10 @@ export default function Page() {
 										</a>
 									</strong>
 									<p>
-										{sub} · {city}
+										{sub} ·{" "}
+										<a href={mapUrl} target="_blank" rel="noopener noreferrer">
+											{city}
+										</a>
 									</p>
 								</div>
 							))}
@@ -321,7 +326,7 @@ export default function Page() {
 							<p className="location-wrap">
 								<a
 									className="location-link"
-									href="https://maps.app.goo.gl/9uB1CQu8Dg77nW4W8"
+									href={p.kanpurMap}
 									target="_blank"
 									rel="noopener noreferrer"
 								>

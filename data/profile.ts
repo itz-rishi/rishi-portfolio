@@ -62,20 +62,21 @@ export const freelanceWork = [
 		"I build features that help members participate and give community managers a way to track server activity.",
 	],
 ];
+export const kanpurMap = "https://maps.app.goo.gl/9uB1CQu8Dg77nW4W8";
 export const education = [
 	[
 		"2023 — 2027",
 		"Pranveer Singh Institute of Technology (PSIT)",
 		"B.Tech in Computer Science and Engineering (Internet of Things)",
 		"Kanpur, Uttar Pradesh",
-		"https://maps.app.goo.gl/Wnqkh71GeJUVXWnr6",
+		"https://www.google.com/maps/search/?api=1&query=Pranveer+Singh+Institute+of+Technology+PSIT+Kanpur+Uttar+Pradesh",
 	],
 	[
 		"2019 — 2022",
 		"Harmilap Mission School",
 		"Intermediate and High School",
 		"Kanpur, Uttar Pradesh",
-		"https://maps.app.goo.gl/oyBh5khSVqzMdqRVA",
+		"https://www.google.com/maps/search/?api=1&query=Harmilap+Mission+School+Kanpur+Uttar+Pradesh",
 	],
 ];
 export const certificates = [
