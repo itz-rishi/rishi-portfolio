@@ -68,12 +68,14 @@ export const education = [
 		"Pranveer Singh Institute of Technology (PSIT)",
 		"B.Tech in Computer Science and Engineering (Internet of Things)",
 		"Kanpur, Uttar Pradesh",
+		"https://maps.app.goo.gl/Wnqkh71GeJUVXWnr6",
 	],
 	[
 		"2019 — 2022",
 		"Harmilap Mission School",
 		"Intermediate and High School",
 		"Kanpur, Uttar Pradesh",
+		"https://maps.app.goo.gl/oyBh5khSVqzMdqRVA",
 	],
 ];
 export const certificates = [

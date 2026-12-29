@@ -217,10 +217,14 @@ export default function Page() {
 					<div className="bio">
 						<div>
 							<p>{p.about}</p>
-							{p.education.map(([year, title, sub, city]) => (
+							{p.education.map(([year, title, sub, city, mapUrl]) => (
 								<div className="entry" key={year}>
 									<small>{year}</small>
-									<strong>{title}</strong>
+									<strong>
+										<a href={mapUrl} target="_blank" rel="noopener noreferrer">
+											{title}
+										</a>
+									</strong>
 									<p>
 										{sub} · {city}
 									</p>

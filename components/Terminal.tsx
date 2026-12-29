@@ -8,7 +8,7 @@ const commands: Record<string, React.ReactNode> = {
 	skills: Object.values(p.skills).join("\n"),
 	projects: p.projects.map((x) => x.title).join("\n"),
 	experience: p.experience.join("\n"),
-	education: p.education.map((x) => x.join(" · ")).join("\n"),
+	education: p.education.map((x) => x.slice(0, 4).join(" · ")).join("\n"),
 	certifications: p.certificates.map((x) => x.title).join("\n"),
 	github: <a href={p.github}>{p.github}</a>,
 	linkedin: <a href={p.linkedin}>LinkedIn ↗</a>,
